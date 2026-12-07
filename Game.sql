@@ -11,7 +11,7 @@
  Target Server Version : 80034
  File Encoding         : 65001
 
- Date: 26/10/2026 09:59:20
+ Date: 07/12/2026 09:33:46
 */
 
 SET NAMES utf8mb4;
@@ -58,7 +58,9 @@ INSERT INTO `game` VALUES ('NOX', 'PC', '2009-03-17 00:00:00');
 INSERT INTO `game` VALUES ('patapon', 'PS4', '2024-03-09 00:00:00');
 INSERT INTO `game` VALUES ('patapon2', 'PS5', '2024-10-11 00:00:00');
 INSERT INTO `game` VALUES ('Piece Out：Avatarland', 'PS5', '2025-07-23 00:00:00');
+INSERT INTO `game` VALUES ('Piece Out：Chess Mate', 'PS5', '2026-11-12 09:31:43');
 INSERT INTO `game` VALUES ('Pinball Heroes', 'PS5', '2025-09-10 19:11:48');
+INSERT INTO `game` VALUES ('Puzzle Drop Carnival', 'PS5', '2026-11-13 09:32:12');
 INSERT INTO `game` VALUES ('Rez ∞', 'PS5', '2025-10-25 18:01:18');
 INSERT INTO `game` VALUES ('simulacra', 'iOS', '2021-05-01 00:00:00');
 INSERT INTO `game` VALUES ('sol cresta', 'PS5', '2025-02-23 00:00:00');
@@ -143,6 +145,7 @@ INSERT INTO `game` VALUES ('勇者斗恶龙XIS：寻觅逝去的时光', 'PS4', 
 INSERT INTO `game` VALUES ('勇者有点太嚣张G', 'PSV', '2014-08-24 00:00:00');
 INSERT INTO `game` VALUES ('十三机兵防卫圈', 'PS4', '2024-01-16 00:00:00');
 INSERT INTO `game` VALUES ('卒业旅行', 'PC', '2008-10-20 00:00:00');
+INSERT INTO `game` VALUES ('印蒂卡', 'PS5', '2026-12-05 09:33:22');
 INSERT INTO `game` VALUES ('危机之翼', 'PS4', '2022-10-10 00:00:00');
 INSERT INTO `game` VALUES ('双人成行', 'PS4', '2023-09-29 19:12:21');
 INSERT INTO `game` VALUES ('双影奇境', 'PS5', '2025-08-24 00:00:00');
@@ -185,7 +188,9 @@ INSERT INTO `game` VALUES ('地平线2：西之绝境', 'PS4', '2023-12-15 00:00
 INSERT INTO `game` VALUES ('地平线：零之曙光', 'PS4', '2020-11-30 00:00:00');
 INSERT INTO `game` VALUES ('地狱军团', 'PSV', '2014-10-12 00:00:00');
 INSERT INTO `game` VALUES ('塔倒：升天', 'PS4', '2022-07-17 00:00:00');
+INSERT INTO `game` VALUES ('塔罗斯的法则2', 'PS5', '2026-11-15 09:32:37');
 INSERT INTO `game` VALUES ('壁中精灵', 'PS4', '2021-02-28 00:00:00');
+INSERT INTO `game` VALUES ('大头盔英雄', 'PS5', '2026-11-08 09:31:08');
 INSERT INTO `game` VALUES ('大富翁2', 'PC', '2020-05-05 00:00:00');
 INSERT INTO `game` VALUES ('大富翁4', 'iOS', '2019-03-01 00:00:00');
 INSERT INTO `game` VALUES ('大富翁6', 'PC', '2009-01-03 00:00:00');
@@ -363,6 +368,7 @@ INSERT INTO `game` VALUES ('永恒格斗Zero', 'PC', '2009-09-19 00:00:00');
 INSERT INTO `game` VALUES ('汐', 'PS4', '2021-02-24 00:00:00');
 INSERT INTO `game` VALUES ('江湖群侠传', 'iOS', '2019-03-24 00:00:00');
 INSERT INTO `game` VALUES ('江湖群侠传2', 'iOS', '2019-03-30 00:00:00');
+INSERT INTO `game` VALUES ('波比的游戏时间：第一章', 'PS5', '2026-11-02 09:30:33');
 INSERT INTO `game` VALUES ('泰坦之旅', 'PC', '2009-09-26 00:00:00');
 INSERT INTO `game` VALUES ('泰坦攻击', 'PSV', '2015-02-09 00:00:00');
 INSERT INTO `game` VALUES ('洛克人', 'PS4', '2024-06-11 00:00:00');
@@ -393,6 +399,7 @@ INSERT INTO `game` VALUES ('猫咪斗恶龙2', 'PS5', '2025-10-19 17:59:45');
 INSERT INTO `game` VALUES ('猫咪斗恶龙3', 'PS5', '2026-05-30 16:00:59');
 INSERT INTO `game` VALUES ('猫娘乐园1', 'PS4', '2021-05-18 00:00:00');
 INSERT INTO `game` VALUES ('王国保卫战：复仇', 'iOS', '2021-05-12 00:00:00');
+INSERT INTO `game` VALUES ('王国：80年代', 'PS5', '2026-10-29 09:30:05');
 INSERT INTO `game` VALUES ('王国：两位君主', 'PS5', '2026-09-20 09:57:26');
 INSERT INTO `game` VALUES ('瑞奇与叮当：时空跳转', 'PS5', '2024-10-23 00:00:00');
 INSERT INTO `game` VALUES ('生化危机2重制版', 'PS5', '2024-11-13 00:00:00');
@@ -491,6 +498,7 @@ INSERT INTO `game` VALUES ('西游记世界', 'FC', '2019-05-29 00:00:00');
 INSERT INTO `game` VALUES ('要塞', 'PC', '2008-11-09 00:00:00');
 INSERT INTO `game` VALUES ('讨鬼传', 'PSV', '2019-06-20 00:00:00');
 INSERT INTO `game` VALUES ('记忆边境', 'PS5', '2025-08-21 00:00:00');
+INSERT INTO `game` VALUES ('谢天谢地你来了', 'PS5', '2026-11-07 09:30:50');
 INSERT INTO `game` VALUES ('贪婪之秋', 'PS4', '2021-01-13 00:00:00');
 INSERT INTO `game` VALUES ('赌神：至尊之战', 'PC', '2007-07-19 00:00:00');
 INSERT INTO `game` VALUES ('赛博朋克2077', 'PS5', '2026-10-01 09:57:48');
@@ -539,6 +547,7 @@ INSERT INTO `game` VALUES ('雨血前传：蜃楼', 'PC', '2013-05-26 00:00:00')
 INSERT INTO `game` VALUES ('雪人兄弟：仙境', 'PS5', '2026-08-29 09:25:19');
 INSERT INTO `game` VALUES ('零：濡鸦之巫女', 'PS4', '2022-04-10 00:00:00');
 INSERT INTO `game` VALUES ('霹雳奇侠传：清香白莲素还真', 'PC', '2008-05-09 00:00:00');
+INSERT INTO `game` VALUES ('非常普通的鹿', 'PS5', '2026-11-22 09:32:54');
 INSERT INTO `game` VALUES ('非洲探险', 'PC', '2019-05-12 00:00:00');
 INSERT INTO `game` VALUES ('风之少年克罗诺亚', 'PS5', '2024-11-01 00:00:00');
 INSERT INTO `game` VALUES ('风之少年克罗诺亚2', 'PS5', '2024-11-04 00:00:00');
